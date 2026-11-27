@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-18T23:26:23 IST" name="Guru99 Suite" finished-at="2026-11-18T23:30:01 IST" duration-ms="217150">
+    <groups>
+    </groups>
+    <test started-at="2026-11-18T23:26:23 IST" name="Guru99 Functional Tests" finished-at="2026-11-18T23:30:01 IST" duration-ms="217150">
+      <class name="com.guru99.tests.CustomerTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.guru99.tests.CustomerTest@3349e9bb]" started-at="2026-11-18T23:26:26 IST" name="setUp" finished-at="2026-11-18T23:27:00 IST" duration-ms="34451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyNewCustomer(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.guru99.tests.CustomerTest@3349e9bb]" started-at="2026-11-18T23:27:00 IST" name="verifyNewCustomer" data-provider="customerData" finished-at="2026-11-18T23:28:12 IST" duration-ms="72142" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mngr669233]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[YtemAqe]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[JechangPeng]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[1997-05-25]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[new12 Mumbai]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Thodupuzha]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Kerala]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[685580]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[8848881965]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[kuttumuttu@gmail.com]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[YtemAqe]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Savings]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[5000.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNewCustomer -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.guru99.tests.CustomerTest@3349e9bb]" started-at="2026-11-18T23:28:12 IST" name="tearDown" finished-at="2026-11-18T23:28:13 IST" duration-ms="430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.guru99.tests.CustomerTest -->
+      <class name="com.guru99.tests.CreateAccountTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.guru99.tests.CreateAccountTest@13c9d689]" started-at="2026-11-18T23:28:13 IST" name="setUp" finished-at="2026-11-18T23:29:31 IST" duration-ms="78276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateAccount(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.guru99.tests.CreateAccountTest@13c9d689]" started-at="2026-11-18T23:29:31 IST" name="testCreateAccount" data-provider="customerData" finished-at="2026-11-18T23:30:00 IST" duration-ms="28881" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mngr669233]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[YtemAqe]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[JechangPeng]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[1997-05-25]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[new12 Mumbai]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Thodupuzha]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Kerala]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[685580]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[8848881965]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[kuttumuttu@gmail.com]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[YtemAqe]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Savings]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[5000.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateAccount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.guru99.tests.CreateAccountTest@13c9d689]" started-at="2026-11-18T23:30:00 IST" name="tearDown" finished-at="2026-11-18T23:30:01 IST" duration-ms="483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.guru99.tests.CreateAccountTest -->
+    </test> <!-- Guru99 Functional Tests -->
+  </suite> <!-- Guru99 Suite -->
+</testng-results>

@@ -1,0 +1,5 @@
+com\guru99\dataproviders\DataProviderCheck.class
+com\guru99\dataproviders\TestDataProvider.class
+com\guru99\tests\CustomerTest.class
+com\guru99\tests\CustomerDetailsTest.class
+com\guru99\tests\LoginTest.class

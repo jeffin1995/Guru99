@@ -1,0 +1,13 @@
+com\guru99\utilities\TestDataReader.class
+com\guru99\listeners\TestListener.class
+com\guru99\utilities\ScreenshotUtils.class
+com\guru99\utilities\ExtentReportManager.class
+com\guru99\pages\LoginPage.class
+com\guru99\pages\HomePage.class
+com\guru99\base\BasePage.class
+com\guru99\utilities\ExcelUtils.class
+com\guru99\pages\EditCustomerPage.class
+com\guru99\pages\NewCustomerPage.class
+com\guru99\base\BaseTest.class
+com\guru99\utilities\ConfigReader.class
+com\guru99\utilities\LoggerUtils.class

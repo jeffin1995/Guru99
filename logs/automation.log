@@ -1,0 +1,6 @@
+2026-11-03 01:27:18 INFO  com.guru99.listeners.TestListener - Test Started: failedTest
+2026-11-03 01:27:18 INFO  com.guru99.tests.ListenerCheck - Failed test is executing
+2026-11-03 01:27:18 ERROR com.guru99.listeners.TestListener - Test Failed: failedTest
+2026-11-03 01:27:25 INFO  com.guru99.listeners.TestListener - Test Started: successfulTest
+2026-11-03 01:27:25 INFO  com.guru99.tests.ListenerCheck - Successful test is executing
+2026-11-03 01:27:25 INFO  com.guru99.listeners.TestListener - Test Passed: successfulTest
